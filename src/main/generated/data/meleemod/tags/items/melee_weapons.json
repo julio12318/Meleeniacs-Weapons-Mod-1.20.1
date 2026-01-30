@@ -1,0 +1,16 @@
+{
+  "replace": false,
+  "values": [
+    "meleemod:meat_weapon",
+    "meleemod:plantain_parasol",
+    "meleemod:syringe",
+    "meleemod:popsicle",
+    "meleemod:rusty_pipe",
+    "meleemod:magic_wand",
+    "meleemod:scissor_blade",
+    "meleemod:pixel_sword",
+    "meleemod:silly_hammer",
+    "meleemod:burning_death_sword",
+    "meleemod:dummy"
+  ]
+}

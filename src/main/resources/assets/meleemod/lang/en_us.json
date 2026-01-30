@@ -1,0 +1,16 @@
+{
+  "item.meleemod.dummy": "Test Dummy",
+
+  "item.meleemod.meat_weapon": "Meat",
+  "item.meleemod.plantain_parasol": "Plantain Parasol",
+  "item.meleemod.syringe": "Syringe",
+  "item.meleemod.popsicle": "Popsicle",
+  "item.meleemod.rusty_pipe": "Rusty Pipe",
+  "item.meleemod.magic_wand": "Magic Wand",
+  "item.meleemod.scissor_blade": "Scissor Blade",
+  "item.meleemod.pixel_sword": "Pixel Sword",
+  "item.meleemod.silly_hammer": "Silly Hammer",
+  "item.meleemod.burning_death_sword": "Burning Death Sword",
+
+  "itemgroup.meleemod.weapons": "Meleeniacs Weapons"
+}

@@ -1,0 +1,38 @@
+{
+	"schemaVersion": 1,
+	"id": "meleemod",
+	"version": "${version}",
+	"name": "Meleeniacs Weapons Mod",
+	"description": "This is an example description! Tell everyone what your mod is about!",
+	"authors": [
+		"julio12318",
+		"Tattleamelia"
+	],
+	"contact": {
+		"homepage": "https://fabricmc.net/",
+		"sources": "https://github.com/FabricMC/fabric-example-mod"
+	},
+	"license": "MIT",
+	"icon": "assets/meleemod/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"net.julio12318.meleemod.MeleeniacsWeaponsMod"
+		],
+		"client": [
+			"net.julio12318.meleemod.MeleeniacsWeaponsModClient"
+		],
+		"fabric-datagen": [
+			"net.julio12318.meleemod.MeleeniacsWeaponsModDataGenerator"
+		]
+	},
+	"mixins": [
+		"meleemod.mixins.json"
+	],
+	"depends": {
+		"fabricloader": ">=0.18.4",
+		"minecraft": "~1.20.1",
+		"java": ">=17",
+		"fabric-api": "*"
+	}
+}
