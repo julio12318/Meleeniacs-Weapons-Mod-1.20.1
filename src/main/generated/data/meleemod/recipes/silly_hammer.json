@@ -1,0 +1,27 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "key": {
+    "A": {
+      "item": "minecraft:red_concrete"
+    },
+    "B": {
+      "item": "minecraft:yellow_concrete"
+    },
+    "C": {
+      "item": "minecraft:white_concrete"
+    },
+    "D": {
+      "item": "minecraft:stick"
+    }
+  },
+  "pattern": [
+    "ABC",
+    "CBA",
+    " D "
+  ],
+  "result": {
+    "item": "meleemod:silly_hammer"
+  },
+  "show_notification": true
+}
