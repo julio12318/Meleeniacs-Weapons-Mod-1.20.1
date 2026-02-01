@@ -2,6 +2,7 @@ package net.julio12318.meleemod;
 
 import net.fabricmc.api.ModInitializer;
 
+import net.julio12318.meleemod.block.ModBlocks;
 import net.julio12318.meleemod.item.ModItemGroups;
 import net.julio12318.meleemod.item.ModItems;
 import org.slf4j.Logger;
@@ -14,7 +15,7 @@ public class MeleeniacsWeaponsMod implements ModInitializer {
 	@Override
 	public void onInitialize() {
 		ModItems.registerModItems();
+		ModBlocks.registerModBlocks();
 		ModItemGroups.registerItemGroups();
-		LOGGER.info("Hello Fabric world!");
 	}
 }

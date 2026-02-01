@@ -2,6 +2,7 @@ package net.julio12318.meleemod.item;
 
 import net.fabricmc.fabric.api.itemgroup.v1.FabricItemGroup;
 import net.julio12318.meleemod.MeleeniacsWeaponsMod;
+import net.julio12318.meleemod.block.ModBlocks;
 import net.minecraft.item.ItemGroup;
 import net.minecraft.item.ItemStack;
 import net.minecraft.item.Items;
@@ -17,17 +18,21 @@ public class ModItemGroups {
             FabricItemGroup.builder().icon(() -> new ItemStack(Items.DIAMOND_SWORD))
                     .displayName(Text.translatable("itemgroup.meleemod.weapons"))
                     .entries((displayContext, entries) -> {
-                        entries.add(ModItems.MEAT_WEAPON);
                         entries.add(ModItems.PLANTAIN_PARASOL);
+                        entries.add(ModItems.SILLY_HAMMER);
+                        entries.add(ModItems.BURNING_DEATH_SWORD);
+                        entries.add(ModItems.MEAT_WEAPON);
+                        entries.add(ModItems.ROMAN_CANDLE);
+                        entries.add(ModItems.KARAMBIT);
                         entries.add(ModItems.SYRINGE);
                         entries.add(ModItems.POPSICLE);
                         entries.add(ModItems.RUSTY_PIPE);
-                        entries.add(ModItems.MAGIC_WAND);
                         entries.add(ModItems.SCISSOR_BLADE);
                         entries.add(ModItems.PIXEL_SWORD);
-                        entries.add(ModItems.SILLY_HAMMER);
-                        entries.add(ModItems.BURNING_DEATH_SWORD);
+                        entries.add(ModItems.MAGIC_WAND);
+                        entries.add(ModBlocks.FLAVORED_ICE);
                         entries.add(ModItems.DUMMY);
+
                     })
                     .build());
 

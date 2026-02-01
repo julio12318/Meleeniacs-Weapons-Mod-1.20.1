@@ -1,17 +1,16 @@
 package net.julio12318.meleemod;
 
 import net.fabricmc.api.ClientModInitializer;
-import net.julio12318.meleemod.item.ModItems;
+import net.fabricmc.fabric.api.blockrenderlayer.v1.BlockRenderLayerMap;
+import net.julio12318.meleemod.block.ModBlocks;
 import net.julio12318.meleemod.util.ModModelPredicates;
-import net.minecraft.client.item.ModelPredicateProviderRegistry;
-import net.minecraft.client.world.ClientWorld;
-import net.minecraft.item.ItemStack;
-import net.minecraft.util.Identifier;
+import net.minecraft.client.render.RenderLayer;
 
 public class MeleeniacsWeaponsModClient implements ClientModInitializer {
     @Override
     public void onInitializeClient() {
-        MeleeniacsWeaponsMod.LOGGER.info("Hey yo your client is being launched");
         ModModelPredicates.registerModPredicates();
+
+        BlockRenderLayerMap.INSTANCE.putBlock(ModBlocks.FLAVORED_ICE, RenderLayer.getTranslucent());
     }
 }

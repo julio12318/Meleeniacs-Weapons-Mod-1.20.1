@@ -1,0 +1,14 @@
+{
+  "parent": "minecraft:item/handheld",
+  "textures": {
+    "layer0": "meleemod:item/syringe"
+  },
+  "overrides": [
+    {
+      "predicate": {
+        "meleemod:used": 1.0
+      },
+      "model": "meleemod:item/syringe_used"
+    }
+  ]
+}

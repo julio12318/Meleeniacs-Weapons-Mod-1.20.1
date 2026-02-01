@@ -2,6 +2,7 @@ package net.julio12318.meleemod.item.custom;
 
 import com.google.common.collect.ImmutableMultimap;
 import com.google.common.collect.Multimap;
+import net.julio12318.meleemod.item.ModItems;
 import net.minecraft.block.BlockState;
 import net.minecraft.entity.EquipmentSlot;
 import net.minecraft.entity.LivingEntity;
@@ -80,7 +81,7 @@ public class PixelSwordItem extends Item {
 
         if (!world.isClient) {
             EnderPearlEntity enderPearlEntity = new EnderPearlEntity(world, user);
-            enderPearlEntity.setItem(new ItemStack(Items.ENDER_PEARL));
+            enderPearlEntity.setItem(new ItemStack(ModItems.PURPLE_PEARL));
             enderPearlEntity.setVelocity(user, user.getPitch(), user.getYaw(), 0.0F, 1.5F, 1.0F);
             world.spawnEntity(enderPearlEntity);
         }

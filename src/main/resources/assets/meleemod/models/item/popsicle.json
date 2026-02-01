@@ -1,0 +1,14 @@
+{
+  "parent": "minecraft:item/handheld",
+  "textures": {
+    "layer0": "meleemod:item/popsicle"
+  },
+  "overrides": [
+    {
+      "predicate": {
+        "meleemod:eaten": 1.0
+      },
+      "model": "meleemod:item/popsicle_eaten"
+    }
+  ]
+}

@@ -1,6 +1,6 @@
 {
   "parent": "minecraft:item/handheld",
   "textures": {
-    "layer0": "meleemod:item/scissor_blade"
+    "layer0": "meleemod:item/syringe_used"
   }
 }

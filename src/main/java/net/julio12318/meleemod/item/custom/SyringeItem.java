@@ -3,6 +3,8 @@ package net.julio12318.meleemod.item.custom;
 import com.google.common.collect.ImmutableMultimap;
 import com.google.common.collect.Multimap;
 import net.minecraft.block.BlockState;
+import net.minecraft.client.item.TooltipContext;
+import net.minecraft.entity.Entity;
 import net.minecraft.entity.EquipmentSlot;
 import net.minecraft.entity.LivingEntity;
 import net.minecraft.entity.attribute.EntityAttribute;
@@ -13,16 +15,21 @@ import net.minecraft.entity.effect.StatusEffects;
 import net.minecraft.entity.player.PlayerEntity;
 import net.minecraft.item.Item;
 import net.minecraft.item.ItemStack;
+import net.minecraft.text.Text;
 import net.minecraft.util.ActionResult;
 import net.minecraft.util.Hand;
 import net.minecraft.util.TypedActionResult;
 import net.minecraft.util.math.BlockPos;
 import net.minecraft.world.World;
+import org.jetbrains.annotations.Nullable;
+
+import java.util.List;
 
 public class SyringeItem extends Item
 {
     private final float attackDamage;
     private final Multimap<EntityAttribute, EntityAttributeModifier> attributeModifiers;
+    private static final String IS_USED = "isUsed";
 
     public SyringeItem(float attackDamage, float attackSpeed, Settings settings) {
         super(settings);
@@ -66,11 +73,35 @@ public class SyringeItem extends Item
         }
 
         if (!user.getWorld().isClient) {
-            entity.addStatusEffect(new StatusEffectInstance(StatusEffects.POISON, 100, 2));
+            entity.addStatusEffect(new StatusEffectInstance(StatusEffects.POISON, 60, 2));
         }
+
+        ItemStack newStack = stack.copy();
+        var nbt = newStack.getOrCreateNbt();
+        nbt.putBoolean(IS_USED, true);
+        user.setStackInHand(hand, newStack);
+
         user.getItemCooldownManager().set(this, 200);
 
         return ActionResult.success(user.getWorld().isClient);
+    }
+
+    @Override
+    public void inventoryTick(ItemStack stack, World world, Entity entity, int slot, boolean selected) {
+        if (world.isClient) {
+            return;
+        }
+        if (!(entity instanceof PlayerEntity player)) {
+            return;
+        }
+        if (!stack.hasNbt()) {
+            return;
+        }
+        var nbt = stack.getNbt();
+        if (nbt.getBoolean(IS_USED) && !(player.getItemCooldownManager().isCoolingDown(this))) {
+            nbt.putBoolean(IS_USED, false);
+        }
+
     }
 
     @Override

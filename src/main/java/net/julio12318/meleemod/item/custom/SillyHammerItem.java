@@ -70,7 +70,7 @@ public class SillyHammerItem extends Item
             float newDamage = currDamage * 2.0f;
             entity.damage(user.getDamageSources().playerAttack(user), newDamage);
         }
-        user.getItemCooldownManager().set(this, 400);
+        user.getItemCooldownManager().set(this, 200);
 
         return ActionResult.success(user.getWorld().isClient);
     }

@@ -27,6 +27,8 @@ public class ModItemTagProvider extends FabricTagProvider.ItemTagProvider {
                 .add(ModItems.PIXEL_SWORD)
                 .add(ModItems.SILLY_HAMMER)
                 .add(ModItems.BURNING_DEATH_SWORD)
+                .add(ModItems.ROMAN_CANDLE)
+                .add(ModItems.KARAMBIT)
                 .add(ModItems.DUMMY);
 
     }

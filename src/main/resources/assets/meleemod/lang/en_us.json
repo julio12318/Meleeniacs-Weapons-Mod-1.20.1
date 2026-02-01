@@ -11,6 +11,10 @@
   "item.meleemod.pixel_sword": "Pixel Sword",
   "item.meleemod.silly_hammer": "Silly Hammer",
   "item.meleemod.burning_death_sword": "Burning Death Sword",
+  "item.meleemod.roman_candle": "Roman Candle",
+  "item.meleemod.karambit": "Karambit",
+
+  "block.meleemod.flavored_ice": "Flavored Ice",
 
   "itemgroup.meleemod.weapons": "Meleeniacs Weapons"
 }

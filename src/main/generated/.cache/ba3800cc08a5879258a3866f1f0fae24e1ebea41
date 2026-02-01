@@ -1,3 +1,13 @@
-// 1.20.1	2026-01-29T22:24:53.6828405	Meleeniacs Weapons Mod/Recipes
-211f9dca3d2f051ab314fa18ab5b5b510650a6ff data\meleemod\advancements\recipes\combat\meat_weapon.json
+// 1.20.1	2026-01-31T04:32:14.590393	Meleeniacs Weapons Mod/Recipes
+20859d408990659bece3cdafd2df68445b6fe9df data\meleemod\advancements\recipes\building_blocks\flavored_ice.json
+e585a20b44b53d4506692591835b63e45564ed68 data\meleemod\advancements\recipes\combat\popsicle.json
 b57e1a0659d495ae2ffa40b72d8620a0ebf9eb3b data\meleemod\recipes\meat_weapon.json
+a6fbc79a0606be5c07c209651cce3cd8b2cf0854 data\meleemod\recipes\roman_candle.json
+9740bf580a9dfeea550e6f3521d2d202c96c3dd5 data\meleemod\recipes\silly_hammer.json
+1a11190341513a226ebf9cbf6b59eb9048600f02 data\meleemod\recipes\burning_death_sword.json
+211f9dca3d2f051ab314fa18ab5b5b510650a6ff data\meleemod\advancements\recipes\combat\meat_weapon.json
+b5eb5f4874b5161d792d81615f41ef5916dcd2b8 data\meleemod\recipes\flavored_ice.json
+d2e6f2300b1f8935e96ce64a8de9cb7c94f0f6a0 data\meleemod\recipes\popsicle.json
+83c97c32b5e63ddb496049949707932bc2909852 data\meleemod\advancements\recipes\combat\burning_death_sword.json
+b26301a348abef19e4e6bcc0e3d5f7826d23bab3 data\meleemod\advancements\recipes\combat\roman_candle.json
+5fde0eee8f38133967b1cc09436f45e0369872f5 data\meleemod\advancements\recipes\combat\silly_hammer.json

@@ -68,7 +68,7 @@ public class MagicWandItem extends Item {
             user.addStatusEffect(new StatusEffectInstance(StatusEffects.INVISIBILITY, 200, 2));
         }
 
-        user.getItemCooldownManager().set(this, 200);
+        user.getItemCooldownManager().set(this, 400);
 
         return TypedActionResult.success(itemStack, world.isClient());
     }

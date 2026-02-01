@@ -6,7 +6,7 @@
   "overrides": [
     {
       "predicate": {
-        "open": 1.0
+        "meleemod:open": 1.0
       },
       "model": "meleemod:item/plantain_parasol_open"
     }

@@ -88,18 +88,6 @@ public class PlantainParasolItem extends Item {
     }
 
     @Override
-    public void appendTooltip(ItemStack stack, @Nullable World world, List<Text> tooltip, TooltipContext context) {
-        boolean finalChoice;
-        if (stack.hasNbt()) {
-            finalChoice = stack.getNbt().getBoolean(IS_COOLING);
-        } else {
-            finalChoice = false;
-        }
-        tooltip.add(Text.literal("Is Cooling Down:" + finalChoice));
-        super.appendTooltip(stack, world, tooltip, context);
-    }
-
-    @Override
     public void inventoryTick(ItemStack stack, World world, Entity entity, int slot, boolean selected) {
         if (world.isClient) {
             return;
